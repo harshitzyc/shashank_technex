@@ -1,7 +1,5 @@
-streamlit>=1.32.0
-xarray>=2024.2.0
-numpy>=1.26.0
-pandas>=2.2.0
-plotly>=5.20.0
-scipy>=1.12.0
-netCDF4>=1.6.5
+streamlit>=1.29.0
+rich>=14.3.3
+markdown-it-py>=4.0.0
+pygments>=2.19.2
+mdurl>=0.1.2
